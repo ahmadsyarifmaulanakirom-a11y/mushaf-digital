@@ -39,117 +39,26 @@ a{color:var(--gold)}
 
 /* ===== TEMA MINIMALIS ELEGAN ===== */
 
-:root {
-  --lapis: #718879;
-  --gold: #829b86;
-  --parch: #f0f0e8;
-  --paper: #faf9f5;
-  --ink: #343b35;
-  --muted: #747c73;
-  --line: #e3e5dc;
-  --mark: #e8eddf;
-  --card: #ffffff;
-  --bad: #a34d45;
-  --arfont: "Amiri", "Traditional Arabic", serif;
-}
-
-body {
-  background: var(--paper);
-  color: var(--ink);
-  font-family: "Source Sans 3", sans-serif;
-}
-
-.top {
-  background: #718879;
-  color: #ffffff;
-  border-bottom: 2px solid #dce5d9;
-}
-
-.top h1 {
-  color: #ffffff;
-}
-
-.top h1 span {
-  color: #edf2e9;
-}
-
+:root {--lapis: #718879;--gold: #829b86;--parch: #f0f0e8;--paper: #faf9f5;--ink: #343b35;--muted: #747c73;--line: #e3e5dc;--mark: #e8eddf;--card: #ffffff;--bad: #a34d45;--arfont: "Amiri", "Traditional Arabic", serif;}
+body {background: var(--paper);color: var(--ink);font-family: "Source Sans 3", sans-serif;}
+.top {background: #718879;color: #ffffff;border-bottom: 2px solid #dce5d9;}
+.top h1 {color: #ffffff;}
+.top h1 span {color: #edf2e9;}
 .top button,
-.top select {
-  border: 1px solid #dce5d9;
-  border-radius: 8px;
-}
-
-.search input {
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  background: #ffffff;
-}
-
-#side {
-  background: #f0f1e9;
-  border-color: var(--line);
-}
-
-#side h3 {
-  color: #607a68;
-}
-
-#side li {
-  border-radius: 7px;
-  border-bottom: 1px solid #e5e7df;
-}
-
+.top select {border: 1px solid #dce5d9;border-radius: 8px;}
+.search input {border: 1px solid var(--line);border-radius: 9px;background: #ffffff;}
+#side {background: #f0f1e9;border-color: var(--line);}
+#side h3 {color: #607a68;}
+#side li {border-radius: 7px;border-bottom: 1px solid #e5e7df;}
 #side li:hover,
-#side li.on {
-  background: #ffffff;
-  color: #607a68;
-}
-
-.surah-head {
-  background: #ffffff;
-  border: 1px solid var(--line);
-  outline: none;
-  border-radius: 14px;
-  box-shadow: 0 4px 18px #343b3508;
-}
-
+#side li.on {background: #ffffff;color: #607a68;}
+.surah-head {background: #ffffff;border: 1px solid var(--line);outline: none;border-radius: 14px;box-shadow: 0 4px 18px #343b3508;}
 .surah-head h2,
-.ornament {
-  color: #607a68;
-}
-
-.verse {
-  background: #ffffff;
-  border: 1px solid var(--line);
-  border-inline-start: 3px solid #91a895;
-  border-radius: 12px;
-  padding: 18px;
-  box-shadow: 0 3px 12px #343b3508;
-}
-
-.hafs {
-  font-family: "Amiri", serif;
-  color: #303c33;
-  line-height: 2.4;
-}
-
-.trans {
-  color: #69736b;
-  line-height: 1.9;
-}
-
+.ornament {color: #607a68;}
+.verse {background: #ffffff;border: 1px solid var(--line);border-inline-start: 3px solid #91a895;border-radius: 12px;padding: 18px;box-shadow: 0 3px 12px #343b3508;}
+.hafs {font-family: "Amiri", serif;color: #303c33;line-height: 2.4;}
+.trans {color: #69736b;line-height: 1.9;}
 .acts button,
-.tabs button {
-  border-radius: 7px;
-}
-
-#toast {
-  background: #718879;
-  color: #ffffff;
-  border: none;
-  border-radius: 10px;
-}
-
-a {
-  color: #607a68;
-}
+.tabs button {border-radius: 7px;}
+#toast {background: #718879;color: #ffffff;border: none;border-radius: 10px;}
+a {color: #607a68;}
