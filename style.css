@@ -70,3 +70,4 @@ a {color: #607a68;}
 :root[data-theme="dark"] .surah-head h2.kufi {color: #d8c28d;}
 :root[data-theme="dark"] .hafs {color: #f1eadb;}
 :root[data-theme="dark"] .verse {border-inline-start-color: #a99a6c;}
+:root[data-theme="dark"] body {background-color: #26352d !important;}
