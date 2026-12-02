@@ -1,6 +1,6 @@
 :root{--lapis:#14305a;--gold:#b8901f;--parch:#f1e4c3;--paper:#f8efd9;--ink:#1d1a14;--muted:#6b5f46;--line:#d9c690;--mark:#f3d36a;--card:#fbf5e4;--bad:#9b2b1f;
 --arfont:"Amiri","Traditional Arabic",serif}
-:root[data-theme=dark]{--lapis:#263b30;--gold:#c9b77d;--parch:#35483c;--paper:#26352d;--ink:#f1eee4;--muted:#c0c5b9;--line:#526457;--mark:#625b3d;--card:#35463b;--bad:#e58a7d;}
+:root[data-theme=dark] {--lapis:#263b30;--gold:#c9b77d;--parch:#35483c;--paper:#26352d;--ink:#f1eee4;--muted:#c0c5b9;--line:#526457;--mark:#625b3d;--card:#35463b;--bad:#e58a7d;}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Source Sans 3",system-ui,sans-serif}
 .kufi{font-family:"Reem Kufi",var(--arfont);font-weight:700}
 .top{position:sticky;top:0;z-index:20;display:flex;gap:10px;align-items:center;padding:8px 14px;background:var(--lapis);color:#f1e4c3;border-bottom:3px double var(--gold)}
