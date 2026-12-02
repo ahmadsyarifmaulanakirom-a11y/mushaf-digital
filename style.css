@@ -71,3 +71,4 @@ a {color: #607a68;}
 :root[data-theme="dark"].hafs {color: #f1eadb;}
 :root[data-theme="dark"].verse {border-inline-start-color: #a99a6c;}
 :root[data-theme="dark"] body {background-color:#26352d !important;}
+:root[data-theme="dark"] .tabs button.on {background: transparent;color: #f1eee4;border-color: #526457;}
