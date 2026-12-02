@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mushaf Digital — Tafsir & Qiraat</title>
+<meta name="description" content="Al-Qur'an digital dengan 20 tafsir, perbedaan riwayat qiraat, terjemah Kemenag, audio, dan penanda baca.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" aria-label="Daftar surah">☰</button>
+  <h1 class="kufi">مصحف <span>Mushaf Digital</span></h1>
+  <div class="search"><input id="q" type="search" placeholder="Cari: surah, 2:255, kata Arab/Indonesia" aria-label="Cari"><div id="results" hidden></div></div>
+  <select id="reciter" aria-label="Qari"></select>
+  <label class="chk"><input type="checkbox" id="autoNext"> lanjut</label>
+  <button id="srcBtn">Sumber</button><button id="themeBtn" aria-label="Tema">☾</button>
+</header>
+<div class="wrap">
+  <aside id="side"><h3 class="kufi">السور</h3><ul id="surahList"></ul><h3 class="kufi">Penanda</h3><ul id="bmList"></ul></aside>
+  <main id="reader"></main>
+</div>
+<div id="modal" hidden></div><div id="toast" hidden></div>
+<noscript>Situs ini memerlukan JavaScript.</noscript>
+<script src="js/data.js"></script><script src="js/core.js"></script><script src="js/app.js"></script>
+</body></html>
