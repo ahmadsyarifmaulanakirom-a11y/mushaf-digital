@@ -66,8 +66,8 @@ a {color: #607a68;}
 
 /* ===== MODE GELAP ELEGAN ===== */
 
-:root[data-theme="dark"] {--lapis: #18251f;--gold: #c5ad72;--parch: #202d26;--paper: #151e19;--ink: #eee9dc;--muted: #b7b6a8;--line: #39483e;--mark: #5c5435;--card: #202b24;--bad: #e58a7d;}
-:root[data-theme="dark"] .surah-head h2.kufi {color: #d8c28d;}
-:root[data-theme="dark"] .hafs {color: #f1eadb;}
-:root[data-theme="dark"] .verse {border-inline-start-color: #a99a6c;}
-:root[data-theme="dark"] body {background-color: #26352d !important;}
+:root[data-theme="dark"]{--lapis:#18251f;--gold:#c5ad72;--parch:#202d26;--paper:#151e19;--ink:#eee9dc;--muted:#b7b6a8;--line:#39483e;--mark:#5c5435;--card:#202b24;--bad:#e58a7d;}
+:root[data-theme="dark"].surah-head h2.kufi {color: #d8c28d;}
+:root[data-theme="dark"].hafs {color: #f1eadb;}
+:root[data-theme="dark"].verse {border-inline-start-color: #a99a6c;}
+:root[data-theme="dark"] body {background-color:#26352d !important;}
