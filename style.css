@@ -22,7 +22,7 @@ main{padding:20px clamp(12px,3vw,40px);min-width:0}
 .verse.flash{animation:fl 1.8s}@keyframes fl{0%,60%{background:var(--mark)}}
 .vbar{display:flex;justify-content:space-between;align-items:center}.num{color:var(--gold);font-weight:600}
 .acts button{background:none;border:1px solid var(--line);color:var(--ink);margin-inline-start:4px;padding:2px 9px;cursor:pointer;font:inherit}.acts button:hover,.acts button.on{border-color:var(--gold);color:var(--gold)}
-.hafs{font-family:"KFGQPC-Hafs",var(--arfont);font-size:clamp(1.7rem,3.2vw,2.3rem);line-height:2.3;text-align:right;margin:.4rem 0}
+.hafs{font-family:"Hafs18",var(--arfont);font-size:clamp(1.7rem,3.2vw,2.3rem);line-height:2.3;text-align:right;margin:.4rem 0}
 .trans{color:var(--muted);margin:.2rem 0 .4rem}.panel{border-top:1px dashed var(--gold);margin-top:10px;padding-top:10px}
 .riw{padding:8px 0;border-bottom:1px dotted var(--line)}.riw h4{margin:0 0 4px;color:var(--gold)}.riwtext{font-size:1.9rem;line-height:2.2;margin:.2rem 0}
 mark{background:var(--mark);color:inherit;padding:0 3px;border-radius:2px}.meta,.muted{color:var(--muted);font-size:.9rem}.err{color:var(--bad)}
