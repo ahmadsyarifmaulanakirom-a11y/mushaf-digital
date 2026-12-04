@@ -7,16 +7,18 @@
   function loadPageFont(number) {const pad = pageNumber(number);const id = "mushaf-font-" + pad;if (!document.getElementById(id)) {const style = document.createElement("style");style.id = id;style.textContent = `
   @font-face {font-family: "MushafPage${pad}";src: url("${FONT_URL}${pad}.woff2") format("woff2");}`;document.head.appendChild(style);}
     return "MushafPage" + pad;}
-  function createControls() {return `<div class="mushaf-controls">
-        <button id="mushafPrev">‹ Sebelumnya</button>
-        <span id="mushafPageNumber">Halaman 1 / 604</span>
-        <button id="mushafNext">Berikutnya ›</button>
-      </div>
-      <div id="mushafPage" class="mushaf-page">
-        Memuat halaman mushaf...
-      </div>
-    `;
-  }
+function createControls() {
+  return `
+    <div id="mushafPage" class="mushaf-page">
+      Memuat halaman mushaf...
+    </div>
+    <div class="mushaf-controls">
+      <button id="mushafPrev">‹ Sebelumnya</button>
+      <span id="mushafPageNumber">Halaman 1 / 604</span>
+      <button id="mushafNext">Berikutnya ›</button>
+    </div>
+  `;
+}
 
   async function showPage(number) {
     currentPage = Math.max(1, Math.min(604, number));
