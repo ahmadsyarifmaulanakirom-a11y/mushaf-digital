@@ -69,7 +69,7 @@ function renderList(filter = "") {
   const q = filter.trim().toLowerCase();
   S.chapters.filter(c => !q || String(c.id) === q || c.tr.toLowerCase().includes(q) || c.en.toLowerCase().includes(q) || c.ar.includes(q)).forEach(c => {
     const li = el("li", c.id === S.cur ? "on" : "", `<b>${c.id}</b><span class="tr">${esc(c.tr)}</span><span class="ar">${esc(c.ar)}</span>`);
-    li.onclick = () => { go(c.id); $("#side").classList.remove("open"); };
+    li.onclick = () => {if (document.body.classList.contains("mushaf-mode")) {window.goToMushafSurah(c.id);} else {go(c.id);}$("#side").classList.remove("open");};
     ul.appendChild(li);
   });
 }
