@@ -157,3 +157,37 @@ body.mushaf-mode .mushaf-controls {
   align-items: center;
   direction: ltr;
 }
+
+
+/* ORNAMEN BINGKAI MUSHAF MADINAH */
+body.mushaf-mode .mushaf-page {
+  position: relative;
+  background-color: #fffdf2;
+  border: 8px double #a58a50;
+  outline: 2px solid #315b48;
+  outline-offset: 5px;
+  box-shadow:
+    inset 0 0 0 3px #e3d3a8,
+    inset 0 0 0 5px #315b48,
+    0 5px 20px #0002;
+  padding: 50px 45px;
+}
+
+body.mushaf-mode .mushaf-page::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid #b49a5b;
+  pointer-events: none;
+}
+
+body.mushaf-mode .mushaf-surah {
+  border: 2px solid #a58a50;
+  background: #f5efd9;
+  color: #315b48;
+  margin-bottom: 12px;
+}
+
+body.mushaf-mode .mushaf-basmala {
+  color: #315b48;
+}
