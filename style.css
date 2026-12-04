@@ -72,3 +72,14 @@ a {color: #607a68;}
 :root[data-theme="dark"].verse {border-inline-start-color: #a99a6c;}
 :root[data-theme="dark"] body {background-color:#26352d !important;}
 :root[data-theme="dark"] .tabs button.on {background: transparent;color: #f1eee4;border-color: #526457;}
+
+/* MODE BACA MUSHAF */
+body.read-mode #side,
+body.read-mode .top .search,
+body.read-mode #reciter,
+body.read-mode #autoNext,
+body.read-mode #srcBtn,
+body.read-mode #themeBtn {display: none !important;}
+body.read-mode .top {justify-content: center;}
+body.read-mode #reader {width: 100%;max-width: 900px;margin: 20px auto;background: #fffdf5;color: #222;padding: 30px;border: 1px solid #d8cba8;border-radius: 8px;}
+body.read-mode #readModeBtn {display: none;}
