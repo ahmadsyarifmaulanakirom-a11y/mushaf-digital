@@ -122,3 +122,38 @@ body.mushaf-mode #side {z-index: 1001;}
 @media (max-width: 600px) {body.mushaf-mode .mushaf-page {padding: 25px 12px;min-height: 700px;}
 body.mushaf-mode .mushaf-line {font-size: 18px;}
 }
+
+
+/* PERBAIKAN POSISI HALAMAN DAN TOMBOL */
+body.mushaf-mode #reader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body.mushaf-mode .mushaf-page {
+  order: 1;
+  margin: 20px auto;
+  width: min(95%, 700px);
+  text-align: center;
+}
+
+body.mushaf-mode .mushaf-line {
+  width: 100%;
+  text-align: center;
+  direction: rtl;
+  white-space: normal;
+}
+
+body.mushaf-mode .mushaf-surah,
+body.mushaf-mode .mushaf-basmala {text-align: center;}
+
+body.mushaf-mode .mushaf-controls {
+  order: 2;
+  width: min(95%, 700px);
+  margin: 15px auto 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  direction: ltr;
+}
