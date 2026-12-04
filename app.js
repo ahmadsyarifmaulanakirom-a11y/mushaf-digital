@@ -267,12 +267,15 @@ async function init() {
   $("#q").onkeydown = e => { if (e.key === "Enter") { const f = $("#results .res"); if (f) f.click(); } };
   loadFonts(); await loadChapters(); renderList(); renderBm();
   const l = store.get("last", { s: 1, a: 1 });
-  go(l.s, l.a > 1 ? l.a : undefined);
+  go(l.s, l.a > 1 ? l.a : undefined);const readModeBtn = document.getElementById("readModeBtn");
+const verseModeBtn = document.getElementById("verseModeBtn");
+readModeBtn.addEventListener("click", () => {document.body.classList.add("read-mode");});
+verseModeBtn.addEventListener("click", () => {document.body.classList.remove("read-mode");});
 }
 document.addEventListener("DOMContentLoaded", init);
 
 
-// PENGATUR MODE TAMPILAN
+
 const readModeBtn = document.getElementById("readModeBtn");
 const verseModeBtn = document.getElementById("verseModeBtn");
 readModeBtn.addEventListener("click", () => {document.body.classList.add("read-mode");});
