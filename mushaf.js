@@ -3,6 +3,26 @@
   const FONT_URL ="https://raw.githubusercontent.com/zonetecde/mushaf-layout/refs/heads/v2/fonts/QPC2/p";
   let currentPage = 1;
   let originalReader = "";
+  let surahPages = null;
+
+async function goToMushafSurah(surahNumber) {
+  try {
+    if (!surahPages) {
+      const response = await fetch(
+        "https://raw.githubusercontent.com/ouryhamdalaye/madinah-mushaf-json/main/pages/meta.json"
+      );
+      if (!response.ok) throw new Error("Gagal memuat data surah");
+      surahPages = await response.json();
+    }
+
+    const surah = surahPages.find(s => s.id === surahNumber);
+    if (surah) showPage(surah.start_page);
+  } catch (error) {
+    alert("Halaman awal surah gagal ditemukan. Periksa koneksi internet.");
+  }
+}
+
+window.goToMushafSurah = goToMushafSurah;
   function pageNumber(number) {return String(number).padStart(3, "0");}
   function loadPageFont(number) {const pad = pageNumber(number);const id = "mushaf-font-" + pad;if (!document.getElementById(id)) {const style = document.createElement("style");style.id = id;style.textContent = `
   @font-face {font-family: "MushafPage${pad}";src: url("${FONT_URL}${pad}.woff2") format("woff2");}`;document.head.appendChild(style);}
