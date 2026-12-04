@@ -73,13 +73,37 @@ a {color: #607a68;}
 :root[data-theme="dark"] body {background-color:#26352d !important;}
 :root[data-theme="dark"] .tabs button.on {background: transparent;color: #f1eee4;border-color: #526457;}
 
+
 /* MODE BACA MUSHAF */
-body.read-mode #side,
+body.read-mode .wrap {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+}
+
+body.read-mode #reader {
+  display: block;
+  width: min(95%, 850px);
+  margin: 25px auto;
+  padding: 30px;
+  background: #fffdf5;
+  color: #222;
+  border: 1px solid #d8cba8;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* Tombol daftar surah tetap di kiri */
+body.read-mode #menuBtn {display: inline-block !important;position: relative;z-index: 1002;}
+
+/* Daftar surah menjadi panel dari kiri */
+body.read-mode #side {display: block !important;position: fixed;top: 60px;left: 0;bottom: 0;width: 280px;overflow-y: auto;z-index: 1001;background: #fffdf5;transform: translateX(-110%);transition: transform .25s ease;box-shadow: 3px 0 12px #0002;}
+
+body.read-mode #side.open {transform: translateX(0);}
+
+/* Sembunyikan fitur selain membaca */
 body.read-mode .top .search,
 body.read-mode #reciter,
-body.read-mode #autoNext,
+body.read-mode .chk,
 body.read-mode #srcBtn,
 body.read-mode #themeBtn {display: none !important;}
-body.read-mode .top {justify-content: center;}
-body.read-mode #reader {width: 100%;max-width: 900px;margin: 20px auto;background: #fffdf5;color: #222;padding: 30px;border: 1px solid #d8cba8;border-radius: 8px;}
-body.read-mode #readModeBtn {display: none;}
