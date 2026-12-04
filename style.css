@@ -107,3 +107,18 @@ body.read-mode #reciter,
 body.read-mode .chk,
 body.read-mode #srcBtn,
 body.read-mode #themeBtn {display: none !important;}
+
+
+/* TAMPILAN MUSHAF MADINAH */
+body.mushaf-mode .wrap {display: block;width: 100%;}
+body.mushaf-mode #reader {width: 100%;padding: 15px;box-sizing: border-box;}
+body.mushaf-mode .mushaf-page {width: min(100%, 700px);min-height: 900px;margin: 20px auto;padding: 45px 35px;box-sizing: border-box;background: #fffdf2;color: #17251e;border: 8px double #a58a50;outline: 2px solid #d4c49a;outline-offset: 4px;box-shadow: 0 4px 18px #0002;direction: rtl;display: flex;flex-direction: column;justify-content: space-around;}
+body.mushaf-mode .mushaf-line {font-size: 25px;line-height: 1.9;text-align: justify;direction: rtl;white-space: nowrap;}
+body.mushaf-mode .mushaf-surah {text-align: center;font-family: "Amiri", serif;font-size: 25px;font-weight: bold;padding: 8px;border: 1px solid #a58a50;}
+body.mushaf-mode .mushaf-basmala {text-align: center;font-family: "Amiri", serif;font-size: 25px;padding: 8px;}
+
+body.mushaf-mode .mushaf-controls {display: flex;justify-content: center;align-items: center;gap: 12px;flex-wrap: wrap;margin: 15px auto;}
+body.mushaf-mode #side {z-index: 1001;}
+@media (max-width: 600px) {body.mushaf-mode .mushaf-page {padding: 25px 12px;min-height: 700px;}
+body.mushaf-mode .mushaf-line {font-size: 18px;}
+}
