@@ -273,10 +273,4 @@ readModeBtn.addEventListener("click", () => {document.body.classList.add("read-m
 verseModeBtn.addEventListener("click", () => {document.body.classList.remove("read-mode");});
 }
 document.addEventListener("DOMContentLoaded", init);
-
-
-
-const readModeBtn = document.getElementById("readModeBtn");
-const verseModeBtn = document.getElementById("verseModeBtn");
-readModeBtn.addEventListener("click", () => {document.body.classList.add("read-mode");});
-verseModeBtn.addEventListener("click", () => {document.body.classList.remove("read-mode");});
+console.log("Tombol mode:", $("#readModeBtn"), $("#verseModeBtn"));
