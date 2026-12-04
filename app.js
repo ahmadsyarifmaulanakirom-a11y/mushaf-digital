@@ -270,3 +270,10 @@ async function init() {
   go(l.s, l.a > 1 ? l.a : undefined);
 }
 document.addEventListener("DOMContentLoaded", init);
+
+
+// PENGATUR MODE TAMPILAN
+const readModeBtn = document.getElementById("readModeBtn");
+const verseModeBtn = document.getElementById("verseModeBtn");
+readModeBtn.addEventListener("click", () => {document.body.classList.add("read-mode");});
+verseModeBtn.addEventListener("click", () => {document.body.classList.remove("read-mode");});
