@@ -90,6 +90,30 @@
 #homePage[hidden] {
   display: none !important;
 }
+  
+/* WATERMARK AL-QURAN TERBUKA */
+
+#homePage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+#homePage::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cg fill='%23176b3a' fill-opacity='.5'%3E%3Cpath d='M400 130 C300 70 170 80 60 120 L60 370 C180 330 300 340 400 410 Z'/%3E%3Cpath d='M400 130 C500 70 630 80 740 120 L740 370 C620 330 500 340 400 410 Z'/%3E%3Cpath d='M390 410 L410 410 L410 430 L390 430 Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%23176b3a' stroke-opacity='.5' stroke-width='10' stroke-linecap='round'%3E%3Cpath d='M400 130 L400 410'/%3E%3Cpath d='M80 390 L400 450 L720 390'/%3E%3C/g%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: min(85vw, 750px);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
 </style>
 </head>
 
@@ -106,15 +130,20 @@
       اِقْرَؤُوا الْقُرْآنَ
     </button>
   </h1>
+ <p class="home-hadith" dir="rtl">
+  فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ
+  شَفِيعًا لِأَصْحَابِهِ
+</p>
 
-  <p class="home-subtitle">
-    Iqra'ul Qur'āna
-  </p>
+<p class="home-translation">
+  Bacalah Al-Qur'an, karena sesungguhnya Al-Qur'an
+  akan datang pada hari kiamat sebagai pemberi syafaat
+  bagi para pembacanya.
+</p>
 
-  <p class="home-hadith" dir="rtl">
-    فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ
-    شَفِيعًا لِأَصْحَابِهِ
-  </p>
+<p class="home-source">
+  (HR. Muslim, No. 804)
+</p>
 
 </section>
 
