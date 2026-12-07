@@ -191,18 +191,23 @@
 <!-- NAVIGASI HOME KE MUSHAF -->
 
 <script>
+const homePage = document.getElementById('homePage');
+const appPage = document.getElementById('appPage');
+
+// Masuk ke Mushaf
 document.getElementById('enterQuran').addEventListener('click', function () {
-
-  document.getElementById('homePage').hidden = true;
-
-  document.getElementById('appPage').hidden = false;
-
-  window.scrollTo({
-    top: 0,
-    behavior: 'smooth'
-  });
-
+  homePage.hidden = true;
+  appPage.hidden = false;
+  window.scrollTo(0, 0);
 });
+
+// Kembali ke Home
+document.getElementById('homeBtn').addEventListener('click', function () {
+  appPage.hidden = true;
+  homePage.hidden = false;
+  window.scrollTo(0, 0);
+});
+</script>
 </script>
 
 </body>
