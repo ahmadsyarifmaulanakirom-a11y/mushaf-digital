@@ -1,29 +1,209 @@
+
 <!doctype html>
 <html lang="id" dir="ltr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
 <title>Mushaf Digital — Tafsir & Qiraat</title>
+
 <meta name="description" content="Al-Qur'an digital dengan 20 tafsir, perbedaan riwayat qiraat, terjemah Kemenag, audio, dan penanda baca.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/thetruetruth/quran-data-kfgqpc@main/css/kfgqpc.font.css"><link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/thetruetruth/quran-data-kfgqpc@main/css/kfgqpc.font.css">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* HOME PAGE */
+
+#homePage {
+  min-height: 100vh;
+  width: 100%;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  box-sizing: border-box;
+  color: #176b3a;
+}
+
+#homePage .home-title {
+  font-family: 'Amiri', serif;
+  font-size: clamp(36px, 7vw, 64px);
+  font-weight: 700;
+  margin: 0 0 5px;
+  line-height: 1.8;
+}
+
+#homePage .home-subtitle {
+  font-family: Georgia, serif;
+  font-size: clamp(20px, 4vw, 30px);
+  font-style: italic;
+  margin: 0 0 28px;
+}
+
+#homePage .home-hadith {
+  font-family: 'Amiri', serif;
+  font-size: clamp(23px, 4.5vw, 39px);
+  line-height: 2;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* LAFADZ YANG BISA DIKLIK */
+
+#enterQuran {
+  display: inline-block;
+  color: #176b3a;
+  background: transparent;
+  border: none;
+  padding: 0 8px;
+  cursor: pointer;
+  font-family: 'Amiri', serif;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: inherit;
+  transition: color 0.2s ease;
+}
+
+#enterQuran:hover {
+  color: #0b4325;
+}
+
+#enterQuran:focus-visible {
+  outline: 2px solid #176b3a;
+  outline-offset: 5px;
+  border-radius: 5px;
+}
+
+/* HALAMAN APLIKASI */
+
+#appPage[hidden],
+#homePage[hidden] {
+  display: none !important;
+}
+</style>
 </head>
+
 <body>
+
+<!-- ========================= -->
+<!-- HALAMAN HOME -->
+<!-- ========================= -->
+
+<section id="homePage">
+
+  <h1 class="home-title">
+    <button id="enterQuran" type="button">
+      اِقْرَؤُوا الْقُرْآنَ
+    </button>
+  </h1>
+
+  <p class="home-subtitle">
+    Iqra'ul Qur'āna
+  </p>
+
+  <p class="home-hadith" dir="rtl">
+    فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ
+    شَفِيعًا لِأَصْحَابِهِ
+  </p>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- APLIKASI MUSHAF DIGITAL -->
+<!-- ========================= -->
+
+<div id="appPage" hidden>
+
 <header class="top">
+
   <button id="menuBtn" aria-label="Daftar surah">☰</button>
+
   <h1 class="kufi">مصحف <span>Mushaf Digital</span></h1>
-  <div class="search"><input id="q" type="search" placeholder="Cari: surah, 2:255, kata Arab/Indonesia" aria-label="Cari"><div id="results" hidden></div></div>
+
+  <div class="search">
+    <input id="q" type="search"
+      placeholder="Cari: surah, 2:255, kata Arab/Indonesia"
+      aria-label="Cari">
+    <div id="results" hidden></div>
+  </div>
+
   <button id="readModeBtn">Baca Mushaf</button>
   <button id="verseModeBtn">Ayat per Ayat</button>
+
   <select id="reciter" aria-label="Qari"></select>
-  <label class="chk"><input type="checkbox" id="autoNext"> lanjut</label>
-  <button id="srcBtn">Sumber</button><button id="themeBtn" aria-label="Tema">☾</button>
+
+  <label class="chk">
+    <input type="checkbox" id="autoNext"> lanjut
+  </label>
+
+  <button id="srcBtn">Sumber</button>
+  <button id="themeBtn" aria-label="Tema">☾</button>
+
 </header>
+
 <div class="wrap">
-  <aside id="side"><h3 class="kufi">السور</h3><ul id="surahList"></ul><h3 class="kufi">Penanda</h3><ul id="bmList"></ul></aside>
+
+  <aside id="side">
+
+    <h3 class="kufi">السور</h3>
+    <ul id="surahList"></ul>
+
+    <h3 class="kufi">Penanda</h3>
+    <ul id="bmList"></ul>
+
+  </aside>
+
   <main id="reader"></main>
+
 </div>
-<div id="modal" hidden></div><div id="toast" hidden></div>
-<noscript>Situs ini memerlukan JavaScript.</noscript>
-<script src="data.js"></script><script src="core.js"></script><script src="app.js"></script><script src="mushaf.js"></script>
-</body></html>
+
+<div id="modal" hidden></div>
+<div id="toast" hidden></div>
+
+</div>
+
+
+<noscript>
+  Situs ini memerlukan JavaScript.
+</noscript>
+
+
+<!-- ========================= -->
+<!-- JAVASCRIPT LAMA -->
+<!-- ========================= -->
+
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+<script src="mushaf.js"></script>
+
+<!-- NAVIGASI HOME KE MUSHAF -->
+
+<script>
+document.getElementById('enterQuran').addEventListener('click', function () {
+
+  document.getElementById('homePage').hidden = true;
+
+  document.getElementById('appPage').hidden = false;
+
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+
+});
+</script>
+
+</body>
+</html>
